@@ -1,0 +1,15 @@
+[tool.poetry]
+name = "webcalc"
+version = "0.0.1"
+description = "Uma calculadora web baseada em Flask"
+authors = ["Seu Nome <toliveir123@gmail.com>"]
+packages = [{include = "webcalc", from = "src"}]
+
+[tool.poetry.dependencies]
+python = ">=3.9"
+flask = ">=3.1.1,<4.0.0"
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
